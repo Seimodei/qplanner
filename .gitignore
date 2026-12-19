@@ -130,3 +130,10 @@ dist
 .pnp.*
 
 .DS_Store
+
+# VitePress build output
+docs/.vitepress/dist
+docs/.vitepress/cache
+
+# Claude AI context file
+CLAUDE.md
